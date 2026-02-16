@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+  margin-top: 15px;
+}
+
+#game {
+  width: 500px;
+  max-width: 95%;
+  margin-top: 20px;
+}
+
+#board {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+.tile {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  background: linear-gradient(135deg, #ffd7b5, #ff9a76);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.tile.covered {
+  background: linear-gradient(135deg, #cccccc, #999999);
+}
+
+#tray {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+  min-height: 60px;
+}
+
+.tray-tile {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #ffeb3b, #ffc107);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  font-size: 22px;
+}
+
+#controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+#controls button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #ff6f61;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+  .tile.blocked {
+    opacity: 0.4; /* dimmed for blocked tiles */
+    cursor: not-allowed;
+}
+
+.tile.unblocked {
+    opacity: 1;
+    cursor: pointer;
+}
+}
